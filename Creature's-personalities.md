@@ -1,0 +1,5 @@
+- 0 health
+- 4 attack
+- 8 defense
+- 12 intelligence
+- 16 speed
